@@ -5,7 +5,7 @@
 
 **An AI website builder, and hosting for the pages your AI makes.**
 
-[buildonce.ai](https://buildonce.ai) · [AI Pages](https://buildonce.ai/ai-pages/) · [Start building](https://app.buildonce.ai/register)
+[buildonce.ai](https://buildonce.ai) · [AI Pages](https://buildonce.ai/ai-pages/) · [Start building](https://buildonce.ai)
 
 ## What we make
 
@@ -29,7 +29,7 @@ Describe your business and Build Once writes the copy and creates a website you 
 
 ## Get started with AI Pages
 
-1. Create an account at [app.buildonce.ai](https://app.buildonce.ai/register) and confirm your email address.
+1. Create an account at [buildonce.ai](https://buildonce.ai) and confirm your email address.
 2. Add the connector `https://mcp.buildonce.ai` to your assistant, or install [publish-and-host](https://github.com/buildonce-ai/publish-and-host) as a plugin and the connector and the skill come together.
 3. Ask for a page and say "publish it".
 
